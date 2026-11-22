@@ -1,0 +1,178 @@
+<!DOCTYPE html><html lang="ru"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>3D-зал музея · Школа № 727</title><meta name="description" content="Виртуальный зал музея: ходите по залу и рассматривайте экспонаты в 3D."><meta name="generator" content="Astro v5.18.2"><link rel="icon" href="/images/logo.jpg" type="image/jpeg"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@400;500;600;700;800&display=swap" rel="stylesheet"><noscript><style>.reveal { opacity: 1 !important; transform: none !important; }</style></noscript><script>
+      // Тема до первой отрисовки (без «мигания»)
+      (function () {
+        try {
+          var t = localStorage.getItem('site-theme');
+          if (t !== 'light' && t !== 'dark') {
+            var q = new URLSearchParams(location.search).get('theme');
+            t = (q === 'light' || q === 'dark') ? q
+              : (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+          }
+          document.documentElement.setAttribute('data-theme', t);
+        } catch (e) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+      })();
+    </script><script src="https://aframe.io/releases/1.8.0/aframe.min.js"></script><link rel="stylesheet" href="/_astro/_slug_.qD1k7HJW.css">
+<style>.hall-page[data-astro-cid-5hhjjnd3]{padding-bottom:40px}.hall-wrap[data-astro-cid-5hhjjnd3]{position:relative;margin:26px auto 0;max-width:1200px;height:min(72vh,680px);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#070a11}.hall-wrap[data-astro-cid-5hhjjnd3] a-scene[data-astro-cid-5hhjjnd3]{width:100%!important;height:100%!important}.hall-hint[data-astro-cid-5hhjjnd3]{position:absolute;left:18px;bottom:18px;display:grid;gap:8px;padding:14px 16px;border-radius:12px;background:#090d16db;border:1px solid var(--line);backdrop-filter:blur(8px);font-size:.86rem;color:var(--text);transition:opacity .3s ease,transform .3s ease;z-index:5}.hall-hint[data-astro-cid-5hhjjnd3].is-lite{opacity:.55}.hall-hint[data-astro-cid-5hhjjnd3].is-hidden{opacity:0;pointer-events:none;transform:translateY(8px)}.hall-hint-row[data-astro-cid-5hhjjnd3]{display:flex;align-items:center;gap:8px}.hall-hint-row[data-astro-cid-5hhjjnd3] span[data-astro-cid-5hhjjnd3]{color:var(--muted)}.hall-hint[data-astro-cid-5hhjjnd3] kbd[data-astro-cid-5hhjjnd3]{display:inline-grid;place-items:center;min-width:22px;height:22px;padding:0 5px;border-radius:5px;background:#1b2436;border:1px solid #2a3852;font:600 .74rem/1 inherit;color:#c9d4e8}.hall-mouse[data-astro-cid-5hhjjnd3]{display:inline-grid;place-items:center;height:22px;padding:0 8px;border-radius:5px;background:#1b2436;border:1px solid #2a3852;font-size:.74rem;color:#c9d4e8}.hall-hint-close[data-astro-cid-5hhjjnd3]{justify-self:start;margin-top:2px;padding:6px 12px;border-radius:7px;border:1px solid #2a3852;background:#16203a;color:#c9d4e8;font-size:.78rem;cursor:pointer}.hall-hint-close[data-astro-cid-5hhjjnd3]:hover{background:#1d2a4a}.hall-mobile[data-astro-cid-5hhjjnd3]{position:absolute;right:16px;bottom:16px;display:none;gap:10px;z-index:5}.hall-mobile[data-astro-cid-5hhjjnd3].is-on{display:flex}.hall-mobile[data-astro-cid-5hhjjnd3] button[data-astro-cid-5hhjjnd3]{width:58px;height:58px;border-radius:50%;border:1px solid #2a3852;background:#16203ae6;color:#c9d4e8;font-size:1.1rem;cursor:pointer;touch-action:none;user-select:none}.hall-mobile[data-astro-cid-5hhjjnd3] button[data-astro-cid-5hhjjnd3]:active{background:#2563eb;color:#fff}.hall-back[data-astro-cid-5hhjjnd3]{position:absolute;top:14px;left:14px;z-index:5;padding:8px 14px;border-radius:8px;border:1px solid var(--line);background:#090d16db;color:var(--text);font-size:.84rem;text-decoration:none;backdrop-filter:blur(8px)}.hall-back[data-astro-cid-5hhjjnd3]:hover{border-color:var(--brand)}@media(max-width:720px){.hall-wrap[data-astro-cid-5hhjjnd3]{height:68vh}.hall-hint[data-astro-cid-5hhjjnd3]{left:10px;bottom:10px;right:10px;font-size:.8rem}}
+</style></head> <body> <div class="scroll-progress" aria-hidden="true"><span id="scroll-progress-bar"></span></div> <header class="site-header"> <div class="container nav"> <a class="brand" href="/"> <img src="/images/logo.jpg" alt="Логотип" width="36" height="36"> <span>Школа № 727<small>виртуальный музей</small></span> </a> <nav class="nav-links" id="nav-links" aria-label="Основная навигация"> <a href="/" data-spy="top">Главная</a> <a href="/#history" data-spy="history">История</a><a href="/#heroes" data-spy="heroes">Герои</a><a href="/#museum" data-spy="museum">Витрина</a><a href="/hall/">3D-зал</a> </nav> <div class="nav-actions"> <button class="icon-btn" type="button" data-theme-toggle aria-label="Переключить тему" aria-pressed="false"> <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg> <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path></svg> </button> <button class="icon-btn nav-toggle" type="button" id="nav-toggle" aria-controls="nav-links" aria-expanded="false" aria-label="Открыть меню"> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg> </button> </div> </div> </header> <main id="main">  <section class="section hall-page" style="padding-top:26px" data-astro-cid-5hhjjnd3> <div class="container" data-astro-cid-5hhjjnd3> <div class="section-head reveal" data-astro-cid-5hhjjnd3> <span class="eyebrow" data-astro-cid-5hhjjnd3>3D-зал</span> <h2 data-astro-cid-5hhjjnd3>Пройдитесь по музею</h2> <p data-astro-cid-5hhjjnd3>
+Это объёмный зал: по нему можно ходить и рассматривать экспонаты с любой стороны.
+          На компьютере — клавиши <b data-astro-cid-5hhjjnd3>W A S D</b> и мышь, на телефоне — кнопки внизу экрана,
+          в шлеме — «VR» и телепорт.
+</p> </div> </div> <div class="hall-wrap" data-astro-cid-5hhjjnd3> <a-scene id="hall-scene" background="color: #070a11" fog="type: exponential; density: 0.03; color: #070a11" renderer="antialias: true; colorManagement: true" vr-mode-ui="enabled: true" loading-screen="dotsColor: #3b82f6; backgroundColor: #070a11" embedded="true" data-astro-cid-5hhjjnd3="true"> <!-- ---------------- свет ---------------- --> <a-entity light="type: ambient; color: #cfd8ea; intensity: 0.9" data-astro-cid-5hhjjnd3="true"></a-entity> <a-entity light="type: hemisphere; color: #e2e8f5; groundColor: #26314a; intensity: 1.4" data-astro-cid-5hhjjnd3="true"></a-entity> <a-entity light="type: point; color: #ffffff; intensity: 35; distance: 26; decay: 1.4" position="0 3.6 0" data-astro-cid-5hhjjnd3="true"></a-entity> <a-entity light="type: point; color: #6aa1ff; intensity: 18; distance: 20; decay: 1.5" position="-5.5 3.3 -4.5" data-astro-cid-5hhjjnd3="true"></a-entity> <a-entity light="type: point; color: #a78bfa; intensity: 18; distance: 20; decay: 1.5" position="5.5 3.3 4.5" data-astro-cid-5hhjjnd3="true"></a-entity> <!-- ---------------- комната ---------------- --> <a-plane id="floor" class="walkable" position="0 0 0" rotation="-90 0 0" width="14" height="12" material="color: #26324a; roughness: 0.92; metalness: 0.05" data-astro-cid-5hhjjnd3="true"></a-plane> <a-plane position="0 4 0" rotation="90 0 0" width="14" height="12" material="color: #131b2a; roughness: 1" data-astro-cid-5hhjjnd3="true"></a-plane> <a-plane position="0 2 -6" width="14" height="4" material="color: #1a2438; roughness: 1" data-astro-cid-5hhjjnd3="true"></a-plane> <a-plane position="0 2 6" rotation="0 180 0" width="14" height="4" material="color: #1a2438; roughness: 1" data-astro-cid-5hhjjnd3="true"></a-plane> <a-plane position="-7 2 0" rotation="0 90 0" width="12" height="4" material="color: #1d2840; roughness: 1" data-astro-cid-5hhjjnd3="true"></a-plane> <a-plane position="7 2 0" rotation="0 -90 0" width="12" height="4" material="color: #1d2840; roughness: 1" data-astro-cid-5hhjjnd3="true"></a-plane> <a-box position="0 0.04 -5.9" width="13.6" height="0.08" depth="0.08" material="color: #3b82f6; emissive: #3b82f6; emissiveIntensity: 0.9" data-astro-cid-5hhjjnd3="true"></a-box> <a-box position="0 0.04 5.9" width="13.6" height="0.08" depth="0.08" material="color: #3b82f6; emissive: #3b82f6; emissiveIntensity: 0.6" data-astro-cid-5hhjjnd3="true"></a-box> <a-text value="Школа № 727 · виртуальный музей" position="0 3.1 -5.93" align="center" width="9" color="#e8edf7" data-astro-cid-5hhjjnd3="true"></a-text> <a-text value="История · Герои · Экспонаты" position="0 2.62 -5.93" align="center" width="6" color="#5b6478" data-astro-cid-5hhjjnd3="true"></a-text> <!-- ---------------- пьедесталы и экспонаты ---------------- --> <a-entity position="-4.6 0 -2.6" data-astro-cid-5hhjjnd3="true"> <a-cylinder class="clickable" data-slug="samolyot" position="0 0.5 0" radius="0.58" height="1" material="color: #2b3a56; roughness: 0.7; metalness: 0.3" data-astro-cid-5hhjjnd3="true"></a-cylinder> <a-ring position="0 1.005 0" rotation="-90 0 0" radius-inner="0.5" radius-outer="0.58" material="color: #3b82f6; emissive: #3b82f6; emissiveIntensity: 1" data-astro-cid-5hhjjnd3="true"></a-ring> <a-entity class="clickable" data-slug="samolyot" gltf-model="/uploads/airplane.glb" fit-model="target: 0.7" position="0 1 0" animation="property: rotation; to: 0 360 0; loop: true; dur: 26000; easing: linear" data-astro-cid-5hhjjnd3="true"></a-entity> <a-text value="Самолёт" position="0 1.88 0" align="center" width="2.4" color="#c9d4e8" data-astro-cid-5hhjjnd3="true"></a-text> <a-text value="нажмите, чтобы открыть" position="0 1.74 0" align="center" width="1.7" color="#5b6478" data-astro-cid-5hhjjnd3="true"></a-text> </a-entity><a-entity position="-4.6 0 0.6" data-astro-cid-5hhjjnd3="true"> <a-cylinder class="clickable" data-slug="kompas" position="0 0.5 0" radius="0.58" height="1" material="color: #2b3a56; roughness: 0.7; metalness: 0.3" data-astro-cid-5hhjjnd3="true"></a-cylinder> <a-ring position="0 1.005 0" rotation="-90 0 0" radius-inner="0.5" radius-outer="0.58" material="color: #3b82f6; emissive: #3b82f6; emissiveIntensity: 1" data-astro-cid-5hhjjnd3="true"></a-ring> <a-entity class="clickable" data-slug="kompas" gltf-model="/uploads/compass.glb" fit-model="target: 0.7" position="0 1 0" animation="property: rotation; to: 0 360 0; loop: true; dur: 26000; easing: linear" data-astro-cid-5hhjjnd3="true"></a-entity> <a-text value="Компас штурмана" position="0 1.88 0" align="center" width="2.4" color="#c9d4e8" data-astro-cid-5hhjjnd3="true"></a-text> <a-text value="нажмите, чтобы открыть" position="0 1.74 0" align="center" width="1.7" color="#5b6478" data-astro-cid-5hhjjnd3="true"></a-text> </a-entity><a-entity position="-4.6 0 3.6" data-astro-cid-5hhjjnd3="true"> <a-cylinder class="clickable" data-slug="pechatnaya-mashinka" position="0 0.5 0" radius="0.58" height="1" material="color: #2b3a56; roughness: 0.7; metalness: 0.3" data-astro-cid-5hhjjnd3="true"></a-cylinder> <a-ring position="0 1.005 0" rotation="-90 0 0" radius-inner="0.5" radius-outer="0.58" material="color: #3b82f6; emissive: #3b82f6; emissiveIntensity: 1" data-astro-cid-5hhjjnd3="true"></a-ring> <a-entity class="clickable" data-slug="pechatnaya-mashinka" gltf-model="/uploads/typewriter.glb" fit-model="target: 0.7" position="0 1 0" animation="property: rotation; to: 0 360 0; loop: true; dur: 26000; easing: linear" data-astro-cid-5hhjjnd3="true"></a-entity> <a-text value="Печатная машинка" position="0 1.88 0" align="center" width="2.4" color="#c9d4e8" data-astro-cid-5hhjjnd3="true"></a-text> <a-text value="нажмите, чтобы открыть" position="0 1.74 0" align="center" width="1.7" color="#5b6478" data-astro-cid-5hhjjnd3="true"></a-text> </a-entity><a-entity position="4.6 0 -2.6" data-astro-cid-5hhjjnd3="true"> <a-cylinder class="clickable" data-slug="parta" position="0 0.5 0" radius="0.58" height="1" material="color: #2b3a56; roughness: 0.7; metalness: 0.3" data-astro-cid-5hhjjnd3="true"></a-cylinder> <a-ring position="0 1.005 0" rotation="-90 0 0" radius-inner="0.5" radius-outer="0.58" material="color: #3b82f6; emissive: #3b82f6; emissiveIntensity: 1" data-astro-cid-5hhjjnd3="true"></a-ring> <a-entity class="clickable" data-slug="parta" gltf-model="/uploads/desk.glb" fit-model="target: 0.7" position="0 1 0" animation="property: rotation; to: 0 360 0; loop: true; dur: 26000; easing: linear" data-astro-cid-5hhjjnd3="true"></a-entity> <a-text value="Школьная парта" position="0 1.88 0" align="center" width="2.4" color="#c9d4e8" data-astro-cid-5hhjjnd3="true"></a-text> <a-text value="нажмите, чтобы открыть" position="0 1.74 0" align="center" width="1.7" color="#5b6478" data-astro-cid-5hhjjnd3="true"></a-text> </a-entity><a-entity position="4.6 0 0.6" data-astro-cid-5hhjjnd3="true"> <a-cylinder class="clickable" data-slug="globus" position="0 0.5 0" radius="0.58" height="1" material="color: #2b3a56; roughness: 0.7; metalness: 0.3" data-astro-cid-5hhjjnd3="true"></a-cylinder> <a-ring position="0 1.005 0" rotation="-90 0 0" radius-inner="0.5" radius-outer="0.58" material="color: #3b82f6; emissive: #3b82f6; emissiveIntensity: 1" data-astro-cid-5hhjjnd3="true"></a-ring> <a-entity class="clickable" data-slug="globus" gltf-model="/uploads/globe.glb" fit-model="target: 0.7" position="0 1 0" animation="property: rotation; to: 0 360 0; loop: true; dur: 26000; easing: linear" data-astro-cid-5hhjjnd3="true"></a-entity> <a-text value="Глобус" position="0 1.88 0" align="center" width="2.4" color="#c9d4e8" data-astro-cid-5hhjjnd3="true"></a-text> <a-text value="нажмите, чтобы открыть" position="0 1.74 0" align="center" width="1.7" color="#5b6478" data-astro-cid-5hhjjnd3="true"></a-text> </a-entity><a-entity position="4.6 0 3.6" data-astro-cid-5hhjjnd3="true"> <a-cylinder class="clickable" data-slug="teleskop" position="0 0.5 0" radius="0.58" height="1" material="color: #2b3a56; roughness: 0.7; metalness: 0.3" data-astro-cid-5hhjjnd3="true"></a-cylinder> <a-ring position="0 1.005 0" rotation="-90 0 0" radius-inner="0.5" radius-outer="0.58" material="color: #3b82f6; emissive: #3b82f6; emissiveIntensity: 1" data-astro-cid-5hhjjnd3="true"></a-ring> <a-entity class="clickable" data-slug="teleskop" gltf-model="/uploads/telescope.glb" fit-model="target: 0.7" position="0 1 0" animation="property: rotation; to: 0 360 0; loop: true; dur: 26000; easing: linear" data-astro-cid-5hhjjnd3="true"></a-entity> <a-text value="Телескоп" position="0 1.88 0" align="center" width="2.4" color="#c9d4e8" data-astro-cid-5hhjjnd3="true"></a-text> <a-text value="нажмите, чтобы открыть" position="0 1.74 0" align="center" width="1.7" color="#5b6478" data-astro-cid-5hhjjnd3="true"></a-text> </a-entity> <!-- ---------------- игрок ---------------- --> <a-entity id="rig" position="0 0 5" hall-walk="active: true" data-astro-cid-5hhjjnd3="true"> <a-camera id="hall-camera" position="0 1.6 0" look-controls="pointerLockEnabled: false; magicWindowTrackingEnabled: true" data-astro-cid-5hhjjnd3="true"> <a-entity cursor="rayOrigin: mouse; fuse: false" raycaster="objects: .clickable; far: 40" data-astro-cid-5hhjjnd3="true"></a-entity> </a-camera> </a-entity> <!-- VR: лучи контроллеров, клик по экспонату, телепорт по полу --> <a-entity laser-controls="hand: left" raycaster="objects: .clickable, .walkable; far: 40" hall-interact="active: true" data-astro-cid-5hhjjnd3="true"></a-entity> <a-entity laser-controls="hand: right" raycaster="objects: .clickable, .walkable; far: 40" hall-interact="active: true" data-astro-cid-5hhjjnd3="true"></a-entity> </a-scene> <div class="hall-hint" id="hall-hint" data-astro-cid-5hhjjnd3> <div class="hall-hint-row" data-astro-cid-5hhjjnd3> <kbd data-astro-cid-5hhjjnd3>W</kbd><kbd data-astro-cid-5hhjjnd3>A</kbd><kbd data-astro-cid-5hhjjnd3>S</kbd><kbd data-astro-cid-5hhjjnd3>D</kbd><span data-astro-cid-5hhjjnd3>идти</span> </div> <div class="hall-hint-row" data-astro-cid-5hhjjnd3><span class="hall-mouse" data-astro-cid-5hhjjnd3>перетащить</span><span data-astro-cid-5hhjjnd3>смотреть по сторонам</span></div> <div class="hall-hint-row" data-astro-cid-5hhjjnd3><span class="hall-mouse" data-astro-cid-5hhjjnd3>клик</span><span data-astro-cid-5hhjjnd3>открыть экспонат</span></div> <button type="button" class="hall-hint-close" id="hall-hint-close" aria-label="Скрыть подсказку" data-astro-cid-5hhjjnd3>Понятно</button> </div> <div class="hall-mobile" id="hall-mobile" aria-hidden="true" data-astro-cid-5hhjjnd3> <button type="button" data-walk="1" aria-label="Идти вперёд" data-astro-cid-5hhjjnd3>▲</button> <button type="button" data-walk="-1" aria-label="Идти назад" data-astro-cid-5hhjjnd3>▼</button> </div> <a class="hall-back" href="/#museum" data-astro-cid-5hhjjnd3>← Выйти к витрине</a> </div> <div class="container" style="margin-top:22px" data-astro-cid-5hhjjnd3> <div class="callout-note" data-astro-cid-5hhjjnd3> <span class="badge-model" data-astro-cid-5hhjjnd3>3D</span> <p class="muted small" style="margin:0" data-astro-cid-5hhjjnd3>
+Зал работает в браузере на компьютере и телефоне. Кнопка «VR» появляется автоматически,
+          если подключён шлем. Экспонаты — те же модели, что в витрине.
+</p> </div> </div> </section> <script>
+    (function () {
+      if (!window.AFRAME) return;
+      var THREE = window.THREE;
+
+      // ---- вписать модель в высоту и поставить ровно на пьедестал ----
+      AFRAME.registerComponent('fit-model', {
+        schema: { target: { default: 0.7 } },
+        init: function () {
+          var self = this;
+          this.el.addEventListener('model-loaded', function () {
+            var obj = self.el.getObject3D('mesh');
+            if (!obj) return;
+
+            // сбрасываем прошлые сдвиги, чтобы пересчёт был корректным
+            obj.position.set(0, 0, 0);
+            obj.scale.setScalar(1);
+            obj.updateMatrixWorld(true);
+
+            var box = new THREE.Box3().setFromObject(obj);
+            var size = new THREE.Vector3();
+            box.getSize(size);
+            var max = Math.max(size.x, size.y, size.z) || 1;
+            var k = self.data.target / max;
+            obj.scale.setScalar(k);
+            obj.updateMatrixWorld(true);
+
+            // габариты в МИРОВЫХ координатах -> переводим в локальные координаты родителя
+            box.setFromObject(obj);
+            var centerWorld = new THREE.Vector3();
+            box.getCenter(centerWorld);
+            var bottomWorld = new THREE.Vector3(centerWorld.x, box.min.y, centerWorld.z);
+
+            var parent = obj.parent || self.el.object3D;
+            var c = parent.worldToLocal(centerWorld.clone());
+            var b = parent.worldToLocal(bottomWorld.clone());
+
+            obj.position.x -= c.x;
+            obj.position.z -= c.z;
+            obj.position.y -= b.y; // низ модели — на верх пьедестала
+            obj.updateMatrixWorld(true);
+          });
+        },
+      });
+
+      // ---- ходьба: клавиши + кнопки, с ограничением по стенам ----
+      var keys = {};
+      window.__walk = { f: 0 };
+
+      AFRAME.registerComponent('hall-walk', {
+        schema: { active: { default: true } },
+        init: function () {
+          var self = this;
+          this.cam = document.getElementById('hall-camera');
+          window.addEventListener('keydown', function (e) {
+            keys[e.code] = true;
+          });
+          window.addEventListener('keyup', function (e) {
+            keys[e.code] = false;
+          });
+          // чтобы клавиши не «залипали» при уходе со страницы
+          window.addEventListener('blur', function () { keys = {}; window.__walk.f = 0; });
+        },
+        tick: function (t, dt) {
+          if (!this.data.active || !this.cam) return;
+          var d = (dt || 16) / 1000;
+          var fwd = 0;
+          if (keys['KeyW'] || keys['ArrowUp']) fwd += 1;
+          if (keys['KeyS'] || keys['ArrowDown']) fwd -= 1;
+          if (window.__walk.f) fwd = window.__walk.f;
+          var side = 0;
+          if (keys['KeyA'] || keys['ArrowLeft']) side -= 1;
+          if (keys['KeyD'] || keys['ArrowRight']) side += 1;
+          if (!fwd && !side) return;
+
+          var yaw = this.cam.object3D.rotation.y;
+          var speed = 2.7 * d;
+          var p = this.el.object3D.position;
+          var x = p.x + (-Math.sin(yaw) * fwd + Math.cos(yaw) * side) * speed;
+          var z = p.z + (-Math.cos(yaw) * fwd - Math.sin(yaw) * side) * speed;
+          p.set(Math.max(-6.2, Math.min(6.2, x)), 0, Math.max(-5.2, Math.min(5.2, z)));
+        },
+      });
+
+      // ---- VR-контроллеры: клик по экспонату и телепорт ----
+      AFRAME.registerComponent('hall-interact', {
+        schema: { active: { default: true } },
+        init: function () {
+          var el = this.el;
+          el.addEventListener('triggerdown', function () {
+            var rc = el.components.raycaster;
+            if (!rc || !rc.intersections || !rc.intersections.length) return;
+            var hits = rc.intersections;
+            for (var i = 0; i < hits.length; i++) {
+              var hit = hits[i];
+              var target = hit.object && hit.object.el;
+              if (!target || !target.classList) continue;
+              if (target.classList.contains('clickable') && target.dataset.slug) {
+                window.location.href = '/exhibit/' + target.dataset.slug + '/';
+                return;
+              }
+              if (target.classList.contains('walkable')) {
+                var rig = document.getElementById('rig');
+                rig.object3D.position.set(
+                  Math.max(-6.2, Math.min(6.2, hit.point.x)),
+                  0,
+                  Math.max(-5.2, Math.min(5.2, hit.point.z))
+                );
+                return;
+              }
+            }
+          });
+        },
+      });
+
+      // ---- мышь: клик по экспонату открывает карточку ----
+      function bindClicks() {
+        document.querySelectorAll('.clickable[data-slug]').forEach(function (node) {
+          node.addEventListener('click', function () {
+            if (node.dataset.slug) window.location.href = '/exhibit/' + node.dataset.slug + '/';
+          });
+        });
+      }
+
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', bindClicks);
+      } else {
+        bindClicks();
+      }
+
+      document.addEventListener('DOMContentLoaded', function () {
+        // кнопки ходьбы для телефона
+        document.querySelectorAll('[data-walk]').forEach(function (btn) {
+          var dir = Number(btn.dataset.walk);
+          var on = function (e) { e.preventDefault(); window.__walk.f = dir; };
+          var off = function () { window.__walk.f = 0; };
+          btn.addEventListener('pointerdown', on);
+          btn.addEventListener('pointerup', off);
+          btn.addEventListener('pointerleave', off);
+          btn.addEventListener('pointercancel', off);
+        });
+
+        var hint = document.getElementById('hall-hint');
+        var close = document.getElementById('hall-hint-close');
+        if (close) close.addEventListener('click', function () { hint.classList.add('is-hidden'); });
+        setTimeout(function () { if (hint) hint.classList.add('is-lite'); }, 9000);
+
+        if (window.matchMedia('(pointer: coarse)').matches) {
+          var m = document.getElementById('hall-mobile');
+          if (m) { m.classList.add('is-on'); m.removeAttribute('aria-hidden'); }
+        }
+      });
+    })();
+  </script>  </main> <footer class="site-footer"> <div class="container"> <div class="footer-grid"> <div class="footer-brand"> <a class="brand" href="/"> <img src="/images/logo.jpg" alt="Логотип" width="36" height="36"> <span>Школа № 727</span> </a> <p>Москва, Волоколамское шоссе, 71/8с3</p> <p>Виртуальный музей истории школы № 727 и Тушинского аэродрома: история, герои и 3D-экспонаты.</p> </div> <div class="footer-col"> <h4>Разделы</h4> <ul> <li><a href="/">Главная</a></li> <li><a href="/#history">История</a></li><li><a href="/#heroes">Герои</a></li><li><a href="/#museum">Витрина</a></li><li><a href="/hall/">3D-зал</a></li> </ul> </div> <div class="footer-col"> <h4>Музей</h4> <ul> <li><a href="/#place">Место школы</a></li> <li><a href="/#history">История школы</a></li> <li><a href="/#heroes">Герои школы</a></li> </ul> </div> </div> <div class="footer-bottom"> <p>© 2026 ГБОУ Школа № 727. Учебный проект.</p> <p>На месте бывшего Тушинского аэродрома · м. «Спартак»</p> </div> </div> </footer> <button class="to-top" type="button" id="to-top" aria-label="Наверх"> <svg class="to-top-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 15-6-6-6 6"></path></svg> <svg class="to-top-ring" viewBox="0 0 48 48" aria-hidden="true"> <circle class="ring-bg" cx="24" cy="24" r="21"></circle> <circle class="ring-fill" cx="24" cy="24" r="21"></circle> </svg> </button> <script type="module">const c=document.querySelector("[data-theme-toggle]");c&&(document.documentElement.getAttribute("data-theme")==="light"&&c.setAttribute("aria-pressed","true"),c.addEventListener("click",()=>{const e=document.documentElement.getAttribute("data-theme")==="dark"?"light":"dark";document.documentElement.setAttribute("data-theme",e);try{localStorage.setItem("site-theme",e)}catch{}c.setAttribute("aria-pressed",String(e==="light"))}));const m=document.querySelector(".site-header");let p=window.scrollY;window.addEventListener("scroll",()=>{const t=window.scrollY;m&&(t>p&&t>140?m.classList.add("is-hidden"):m.classList.remove("is-hidden"),p=t)},{passive:!0});const f=document.querySelectorAll(".reveal");if("IntersectionObserver"in window){const t=new IntersectionObserver(n=>{n.forEach(s=>{s.isIntersecting&&(s.target.classList.add("is-visible"),t.unobserve(s.target))})},{threshold:.06}),e=window.innerHeight;f.forEach(n=>{const s=n.getBoundingClientRect();s.top<e&&s.bottom>0?n.classList.add("is-visible"):t.observe(n)})}else f.forEach(t=>t.classList.add("is-visible"));const a=[...document.querySelectorAll(".nav-links a[data-spy]")];if(a.length&&"IntersectionObserver"in window){const t=[...document.querySelectorAll("main section[id]")].filter(s=>a.some(o=>o.getAttribute("data-spy")===s.id||s.id==="top"&&o.getAttribute("data-spy")==="top")),e=()=>a.forEach(s=>s.removeAttribute("aria-current")),n=new IntersectionObserver(s=>{s.forEach(o=>{if(!o.isIntersecting)return;e();const r=a.find(u=>u.getAttribute("data-spy")===o.target.id);r&&r.setAttribute("aria-current","page")})},{rootMargin:"-35% 0px -60% 0px"});t.forEach(s=>n.observe(s))}const l=document.getElementById("nav-toggle"),d=document.getElementById("nav-links");l&&d&&(l.addEventListener("click",()=>{const t=d.classList.toggle("is-open");l.setAttribute("aria-expanded",String(t))}),d.addEventListener("click",t=>{t.target.closest("a")&&(d.classList.remove("is-open"),l.setAttribute("aria-expanded","false"))}));document.addEventListener("click",t=>{const e=t.target instanceof Element?t.target.closest(".btn, .to-top"):null;if(!e)return;const n=e.getBoundingClientRect(),s=Math.max(n.width,n.height)*2,o=document.createElement("span");o.className="ripple",o.style.width=o.style.height=`${s}px`,o.style.left=`${t.clientX-n.left-s/2}px`,o.style.top=`${t.clientY-n.top-s/2}px`,e.appendChild(o),o.addEventListener("animationend",()=>o.remove())});const v=document.getElementById("scroll-progress-bar"),i=document.getElementById("to-top"),b=i?i.querySelector(".ring-fill"):null,L=2*Math.PI*21,w=()=>{const t=document.documentElement,e=t.scrollHeight-t.clientHeight,n=e>0?Math.min(1,Math.max(0,window.scrollY/e)):0;v&&(v.style.width=`${n*100}%`),b&&(b.style.strokeDashoffset=`${L*(1-n)}`),i&&i.classList.toggle("is-visible",window.scrollY>500)};window.addEventListener("scroll",w,{passive:!0});w();i&&i.addEventListener("click",()=>window.scrollTo({top:0,behavior:"smooth"}));const g=document.querySelectorAll("[data-count]"),E=t=>{const e=parseFloat(t.dataset.count)||0,n=t.dataset.suffix||"",s=performance.now(),o=1200,r=u=>{const h=Math.min(1,(u-s)/o),y=1-Math.pow(1-h,3);t.textContent=Math.round(e*y).toLocaleString("ru-RU")+n,h<1&&requestAnimationFrame(r)};requestAnimationFrame(r)};if(g.length)if("IntersectionObserver"in window){const t=new IntersectionObserver(e=>{e.forEach(n=>{n.isIntersecting&&(t.unobserve(n.target),E(n.target))})},{threshold:.4});g.forEach(e=>t.observe(e))}else g.forEach(E);document.addEventListener("pointermove",t=>{const e=t.target instanceof Element?t.target.closest(".card"):null;if(!e)return;const n=e.getBoundingClientRect();e.style.setProperty("--mx",`${t.clientX-n.left}px`),e.style.setProperty("--my",`${t.clientY-n.top}px`)},{passive:!0});</script> </body> </html> 
